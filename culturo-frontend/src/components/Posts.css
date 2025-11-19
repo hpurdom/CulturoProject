@@ -1,0 +1,241 @@
+/* Posts Container */
+.posts-container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.posts-loading {
+    text-align: center;
+    padding: 40px;
+    color: #666;
+    font-size: 1.2rem;
+}
+
+/* Create Post Section */
+.create-post-section {
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 25px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.show-create-btn {
+    width: 100%;
+    padding: 15px 20px;
+    background: #f0f2f5;
+    border: none;
+    border-radius: 50px;
+    text-align: left;
+    color: #666;
+    font-size: 1rem;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    transition: background 0.2s ease;
+}
+
+.show-create-btn:hover {
+    background: #e4e6e9;
+}
+
+.create-icon {
+    font-size: 1.3rem;
+}
+
+.create-post-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.create-post-form textarea {
+    width: 100%;
+    padding: 15px;
+    border: 2px solid #e0e0e0;
+    border-radius: 12px;
+    font-size: 1rem;
+    font-family: inherit;
+    resize: vertical;
+    min-height: 100px;
+}
+
+.create-post-form textarea:focus {
+    outline: none;
+    border-color: #B8860B;
+}
+
+.create-post-actions {
+    display: flex;
+    gap: 10px;
+    justify-content: flex-end;
+}
+
+.submit-post-btn {
+    padding: 10px 30px;
+    background: linear-gradient(135deg, #8B0000, #B8860B);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+.submit-post-btn:hover {
+    transform: translateY(-2px);
+}
+
+.cancel-post-btn {
+    padding: 10px 30px;
+    background: #e0e0e0;
+    color: #666;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.cancel-post-btn:hover {
+    background: #d0d0d0;
+}
+
+/* Posts Feed */
+.posts-feed {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.no-posts {
+    background: white;
+    border-radius: 12px;
+    padding: 60px 40px;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.no-posts-icon {
+    font-size: 4rem;
+    margin-bottom: 20px;
+}
+
+.no-posts h3 {
+    color: #1a1a2e;
+    margin-bottom: 10px;
+}
+
+.no-posts p {
+    color: #666;
+}
+
+/* Post Card */
+.post-card {
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    transition: box-shadow 0.3s ease;
+}
+
+.post-card:hover {
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+}
+
+.post-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 15px;
+}
+
+.post-author {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+.author-avatar {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #8B0000, #B8860B);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: 700;
+    font-size: 1.1rem;
+}
+
+.author-info h4 {
+    margin: 0;
+    color: #1a1a2e;
+    font-size: 1rem;
+}
+
+.post-time {
+    margin: 3px 0 0 0;
+    color: #999;
+    font-size: 0.85rem;
+}
+
+.post-content {
+    margin-bottom: 15px;
+    line-height: 1.6;
+}
+
+.post-content p {
+    margin: 0;
+    color: #333;
+    white-space: pre-wrap;
+}
+
+/* Post Actions */
+.post-actions {
+    display: flex;
+    gap: 10px;
+    padding-top: 15px;
+    border-top: 1px solid #e0e0e0;
+}
+
+.action-btn {
+    flex: 1;
+    padding: 10px;
+    background: transparent;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    color: #666;
+    font-weight: 600;
+    transition: background 0.2s ease;
+}
+
+.action-btn:hover {
+    background: #f0f2f5;
+}
+
+.action-icon {
+    font-size: 1.2rem;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .posts-container {
+        padding: 0 10px;
+    }
+
+    .post-card {
+        padding: 15px;
+    }
+
+    .action-btn span:not(.action-icon) {
+        display: none;
+    }
+}

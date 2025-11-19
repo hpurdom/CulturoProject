@@ -1,0 +1,49 @@
+package com.hailey.restapi.dto;
+
+import com.hailey.restapi.model.Users;
+
+/**
+ * Data Transfer Object for login responses. Contains success status, message,
+ * and user data.
+ */
+public class LoginResponse {
+
+    private boolean success;
+    private String message;
+    private Users user;
+
+    // Constructors
+    public LoginResponse() {
+    }
+
+    public LoginResponse(boolean success, String message, Users user) {
+        this.success = success;
+        this.message = message;
+        this.user = user;
+    }
+
+    // Getters and Setters
+    public boolean isSuccess() {
+        return success;
+    }
+
+    public void setSuccess(boolean success) {
+        this.success = success;
+    }
+
+    public String getMessage() {
+        return message;
+    }
+
+    public void setMessage(String message) {
+        this.message = message;
+    }
+
+    public Users getUser() {
+        return user;
+    }
+
+    public void setUser(Users user) {
+        this.user = user;
+    }
+}
